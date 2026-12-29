@@ -36,6 +36,11 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local unreferenced source media (web-optimized outputs live in /public)
+/Portfolio video/
+/brag videos/
+/animations/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
